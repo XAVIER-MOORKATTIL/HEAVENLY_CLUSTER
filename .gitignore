@@ -1,0 +1,17 @@
+# Bypassing the Toil: Ignore the heavy weight of the dependencies
+node_modules/
+
+# The Eternal Seal: Hide the Sovereign URI and Secrets
+.env
+
+# Ignore the OS-specific "Manual Labour" artifacts
+.DS_Store
+Thumbs.db
+
+# Ignore logs of the Pit
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignore local environment history
+.vscode/
